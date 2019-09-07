@@ -35,19 +35,18 @@ Each test follow **Fluent Page Object Model design Pattern**:
 - Accessibility Identifiers
 - Intention is to use the same accessibility identifiers in dev code and test code for all the elements
 
-  public enum UniqueId {
-    static let answerLabel = "Answer"
-    static let firstTextField = "IntegerA"
-    static let secondTextField = "IntegerB"
-    static let computeButton = "ComputeSumButton"
-    
-    enum expectedTexts {
-        static let computeSumText = "Compute Sum"
-    }
-  }
-
+       enum UniqueId {
+          static let computeButton = "ComputeSumButton"
+       }
 
 ## 5. LandingPageElements class
+- lists down all the elements in one place to avoid test code duplication & thus improves better reusability.
+
+    
+    `lazy var computeButton = app.buttons[UniqueId.computeButton].firstMatch`
+
+    `lazy var actual = Int(app.staticTexts[UniqueId.answerLabel].firstMatch.label)`
+
 
 ## 6. UIStatus enum 
 - Wait for different kind of actions
