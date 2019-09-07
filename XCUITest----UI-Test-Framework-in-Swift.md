@@ -29,6 +29,12 @@ Each test follow **Fluent Page Object Model design Pattern**:
 
 
 ## 3. TestData enum
+- Test Data management is essential in any test framework 
+- Agenda is to have all the test data in one place for better reuse 
+
+      enum TestData {
+         static let one = 1
+      } 
 
   
 ## 4. UniqueId enum
