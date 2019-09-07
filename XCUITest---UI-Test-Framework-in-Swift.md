@@ -33,6 +33,19 @@ Each test follow **Fluent Page Object Model design Pattern**:
   
 ## 4. UniqueId enum
 - Accessibility Identifiers
+- Intention is to use the same accessibility identifiers in dev code and test code for all the elements
+
+  public enum UniqueId {
+    static let answerLabel = "Answer"
+    static let firstTextField = "IntegerA"
+    static let secondTextField = "IntegerB"
+    static let computeButton = "ComputeSumButton"
+    
+    enum expectedTexts {
+        static let computeSumText = "Compute Sum"
+    }
+  }
+
 
 ## 5. LandingPageElements class
 
